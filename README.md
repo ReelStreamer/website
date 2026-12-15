@@ -14,7 +14,7 @@ Then visit <http://localhost:8000>.
 
 ## GitHub Pages
 
-The included GitHub Actions workflow publishes the site from the `main` branch to GitHub Pages. No server, API, secrets, or database are needed. Enable Pages in the repository settings and select **GitHub Actions** as the build and deployment source.
+The site is live at <https://reelstreamer.github.io/website/>. Every push to `main` deploys the static files through GitHub Actions. No app server, API, secrets, or database are needed for the website.
 
 ## Content
 
