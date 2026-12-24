@@ -1,43 +1,31 @@
-const languageButton = document.querySelector('.language-toggle');
-const menuButton = document.querySelector('.menu-toggle');
-const navigation = document.querySelector('.main-nav');
-const supportedLanguages = ['nl', 'en'];
-
-function setLanguage(language) {
-  const selected = supportedLanguages.includes(language) ? language : 'nl';
-  document.documentElement.lang = selected;
-
-  document.querySelectorAll('[data-nl][data-en]').forEach((element) => {
-    const text = element.dataset[selected];
-    if (text !== undefined) element.textContent = text;
-  });
-
-  languageButton.textContent = selected === 'nl' ? 'EN' : 'NL';
-  languageButton.setAttribute('aria-label', selected === 'nl' ? 'Switch to English' : 'Schakel naar Nederlands');
-  document.title = selected === 'nl'
-    ? 'ReelStreamer — Jouw media. Jouw server.'
-    : 'ReelStreamer — Your media. Your server.';
-  localStorage.setItem('reelstreamer-language', selected);
+const get = id => document.getElementById(id)
+const menu = get('menu')
+const closeMenu = () => menu.setAttribute('aria-expanded','false')
+menu.onclick = () => menu.setAttribute('aria-expanded',menu.getAttribute('aria-expanded') !== 'true')
+get('links').onclick = closeMenu
+document.addEventListener('keydown', e => { if(e.key === 'Escape') closeMenu() })
+const labels = [...document.querySelectorAll('[data-en]')]
+labels.forEach(el => el.dataset.nl = el.textContent)
+function language(lang){
+  document.documentElement.lang = lang
+  labels.forEach(el => el.textContent = el.dataset[lang])
+  const next = lang === 'nl' ? 'en' : 'nl'
+  get('taal').lang = next
+  get('taal').textContent = next.toUpperCase()
+  document.querySelector('[aria-pressed=true]').click()
 }
-
-languageButton.addEventListener('click', () => {
-  setLanguage(document.documentElement.lang === 'nl' ? 'en' : 'nl');
-});
-
-menuButton.addEventListener('click', () => {
-  const isExpanded = menuButton.getAttribute('aria-expanded') === 'true';
-  menuButton.setAttribute('aria-expanded', String(!isExpanded));
-  menuButton.setAttribute('aria-label', isExpanded ? 'Open menu' : 'Close menu');
-  navigation.classList.toggle('open', !isExpanded);
-});
-
-navigation.querySelectorAll('a[href^="#"]').forEach((link) => {
-  link.addEventListener('click', () => {
-    menuButton.setAttribute('aria-expanded', 'false');
-    menuButton.setAttribute('aria-label', 'Open menu');
-    navigation.classList.remove('open');
-  });
-});
-
-document.querySelector('#year').textContent = new Date().getFullYear();
-setLanguage(localStorage.getItem('reelstreamer-language') || 'nl');
+document.querySelectorAll('[data-id]').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelector('[aria-pressed=true]').setAttribute('aria-pressed',false)
+    btn.setAttribute('aria-pressed',true)
+    const id = btn.dataset.id
+    get('lesson').href = 'handleiding/#' + id
+    get('shot').alt = btn.querySelector('strong').textContent
+    get('shot').src = get('zoom').href = get('full').href = 'handleiding/beelden/' + id + '.png'
+  }
+})
+get('taal').onclick = () => {
+  language(get('taal').lang)
+  try { localStorage.setItem('language',document.documentElement.lang) } catch {}
+}
+try { if(localStorage.getItem('language') === 'en') language('en') } catch {}

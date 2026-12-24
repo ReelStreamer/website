@@ -1,24 +1,7 @@
-# ReelStreamer product website
+# ReelStreamer website
 
-A small, responsive, bilingual product website for ReelStreamer. It is plain HTML, CSS and JavaScript with no backend, build step, analytics, or runtime dependencies. The page itself is stateless and can be served as static files.
+GitHub Pages publishes the static Dutch/English site and Dutch guide on pushes to main. Run locally with `python -m http.server 8000`.
 
-## Run locally
+The app repository's Website bijwerken workflow updates its public website-data branch on main pushes and release events. versie.js loads versie.json on page load. When the source revision differs from the bundled snapshot, the guide reads gids.json, loads screenshots from that revision and links to the generated PDF. GitHub caching may delay visibility. The bundled articles, images and PDF remain available if the feed is unreachable. No cross-repository credentials are required.
 
-Open `index.html` in a browser, or start a static server from this directory:
-
-```powershell
-python -m http.server 8000
-```
-
-Then visit <http://localhost:8000>.
-
-## GitHub Pages
-
-The site is live at <https://reelstreamer.github.io/website/>. Every push to `main` deploys the static files through GitHub Actions. No app server, API, secrets, or database are needed for the website.
-
-## Content
-
-- Change Dutch and English page copy in `index.html` using `data-nl` and `data-en` attributes.
-- Change colors, layout, and responsive rules in `styles.css`.
-- Change language switching and the mobile menu in `script.js`.
-- Release and documentation links point to the main [ReelStreamer repository](https://github.com/ReelStreamer/ReelStreamer).
+To retry publication, run Website bijwerken manually in ReelStreamer/ReelStreamer. To change the text or screenshots, edit web/src/views/documentatie there.

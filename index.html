@@ -1,109 +1,55 @@
 <!doctype html>
 <html lang="nl">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#101114" />
-    <meta name="description" content="ReelStreamer brengt films, series, muziek en strips samen in je eigen thuisbioscoop. Open source, zelf gehost en helemaal van jou." />
-    <meta property="og:title" content="ReelStreamer — Jouw media. Jouw server." />
-    <meta property="og:description" content="Een persoonlijke mediabibliotheek voor films, series, muziek en strips." />
-    <meta property="og:type" content="website" />
-    <link rel="icon" href="./assets/reelstreamer.svg" type="image/svg+xml" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="./styles.css" />
-    <title>ReelStreamer — Jouw media. Jouw server.</title>
-  </head>
-  <body>
-    <a class="skip-link" href="#main" data-nl="Ga naar inhoud" data-en="Skip to content">Ga naar inhoud</a>
-    <header class="site-header">
-      <a class="brand" href="#top" aria-label="ReelStreamer home">
-        <img src="./assets/reelstreamer.svg" alt="ReelStreamer" />
-      </a>
-      <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
-      <nav class="main-nav" aria-label="Hoofdnavigatie">
-        <a href="#experience" data-nl="Ervaar het" data-en="Experience it">Ervaar het</a>
-        <a href="#features" data-nl="Ontdek" data-en="Discover">Ontdek</a>
-        <a href="#install" data-nl="Installeren" data-en="Install">Installeren</a>
-        <button class="language-toggle" type="button" aria-label="Switch language">EN</button>
-        <a class="nav-cta" href="https://github.com/ReelStreamer/ReelStreamer/releases" target="_blank" rel="noreferrer" data-nl="Download ReelStreamer" data-en="Download ReelStreamer">Download ReelStreamer</a>
-      </nav>
-    </header>
-
-    <main id="main">
-      <section class="hero section-wrap" id="top">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span><span data-nl="JOUW MEDIA. JOUW REGELS." data-en="YOUR MEDIA. YOUR RULES.">JOUW MEDIA. JOUW REGELS.</span></div>
-          <h1 data-nl="Jouw thuisbioscoop.&#10;Op jouw manier." data-en="Your home cinema.&#10;Your way.">Jouw thuisbioscoop.<br />Op jouw manier.</h1>
-          <p class="hero-lede" data-nl="Films, series, muziek en strips. Samen in één persoonlijke bibliotheek, op je eigen server." data-en="Movies, series, music and comics. All in one personal library, on your own server.">Films, series, muziek en strips. Samen in één persoonlijke bibliotheek, op je eigen server.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="https://github.com/ReelStreamer/ReelStreamer/releases" target="_blank" rel="noreferrer"><span data-nl="Download gratis" data-en="Download for free">Download gratis</span><span aria-hidden="true">↗</span></a>
-            <a class="button button-quiet" href="#experience"><span class="play-icon" aria-hidden="true">▶</span><span data-nl="Bekijk ReelStreamer in actie" data-en="See ReelStreamer in Action">Bekijk ReelStreamer in actie</span></a>
-          </div>
-          <div class="hero-meta"><span data-nl="Gratis & open source" data-en="Free & open source">Gratis & open source</span><i></i><span data-nl="Windows · Linux · Docker" data-en="Windows · Linux · Docker">Windows · Linux · Docker</span></div>
-        </div>
-
-        <div class="hero-visual" aria-label="Voorbeeld van de ReelStreamer bibliotheek">
-          <div class="visual-glow"></div>
-          <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
-          <div class="screen-frame">
-            <div class="screen-topbar"><div class="window-dots"><i></i><i></i><i></i></div><div class="screen-brand"><span class="brand-mark">R</span> ReelStreamer</div><div class="screen-avatar">R</div></div>
-            <div class="screen-content">
-              <aside class="screen-side"><div class="side-line active"><b>⌂</b><span data-nl="Ontdekken" data-en="Discover">Ontdekken</span></div><div class="side-line"><b>▣</b><span data-nl="Mijn bibliotheek" data-en="My library">Mijn bibliotheek</span></div><div class="side-line"><b>♡</b><span data-nl="Wensenlijst" data-en="Watchlist">Wensenlijst</span></div><div class="side-spacer"></div><div class="side-line"><b>⚙</b><span data-nl="Instellingen" data-en="Settings">Instellingen</span></div></aside>
-              <div class="screen-main">
-                <div class="screen-greeting"><div class="screen-overline" data-nl="JOUW WERELD, JOUW SCHERM" data-en="YOUR WORLD, YOUR SCREEN">JOUW WERELD, JOUW SCHERM</div><div class="screen-title" data-nl="Vanavond op jouw lijst" data-en="On your list tonight">Vanavond op jouw lijst</div></div>
-                <div class="mock-posters">
-                  <article class="mock-poster poster-aurora"><div class="poster-sun"></div><span class="poster-type">FEATURED · 4K</span><strong>Beyond<br />the Blue</strong><small>SCI-FI&nbsp; · &nbsp;2026</small></article>
-                  <article class="mock-poster poster-afterglow"><div class="poster-moon"></div><span class="poster-type">JUST ADDED</span><strong>After<br />the Rain</strong><small>DRAMA&nbsp; · &nbsp;2025</small></article>
-                  <article class="mock-poster poster-wild"><div class="poster-ridge"></div><span class="poster-type">CONTINUE WATCHING</span><strong>Wild<br />Horizons</strong><small>ADVENTURE&nbsp; · &nbsp;2024</small></article>
-                </div>
-                <div class="screen-bottom"><span><i></i><span data-nl="Voorbeeldbibliotheek" data-en="Sample library">Voorbeeldbibliotheek</span></span><span data-nl="Films · series · muziek · strips" data-en="Movies · series · music · comics">Films · series · muziek · strips</span></div>
-              </div>
-            </div>
-          </div>
-          <div class="float-chip chip-sync"><span class="chip-icon">↻</span><span><b data-nl="Jouw bibliotheek" data-en="Your library">Jouw bibliotheek</b><small data-nl="Altijd klaar voor jou" data-en="Always ready for you">Altijd klaar voor jou</small></span></div>
-          <div class="float-chip chip-play"><span class="play-disc">▶</span><span><b data-nl="Speelt nu af" data-en="Now playing">Speelt nu af</b><small data-nl="Op jouw netwerk" data-en="On your network">Op jouw netwerk</small></span></div>
-        </div>
-        <div class="hero-scroll"><span></span><span data-nl="Scroll om te ontdekken" data-en="Scroll to explore">Scroll om te ontdekken</span></div>
-      </section>
-
-      <section class="experience-section" id="experience">
-        <div class="section-wrap experience-layout">
-          <div class="experience-heading"><span class="section-kicker" data-nl="KIJK BINNEN" data-en="TAKE A LOOK INSIDE">KIJK BINNEN</span><h2 data-nl="Al je media.&#10;Eén fijne plek." data-en="All your media.&#10;One beautiful place.">Al je media.<br />Eén fijne plek.</h2><p data-nl="Een bibliotheek die zich thuis voelt op je tv, laptop én telefoon. Blader, ontdek en speel af waar jij wilt." data-en="A library that feels right on your TV, laptop and phone. Browse, discover and press play wherever you are.">Een bibliotheek die zich thuis voelt op je tv, laptop én telefoon. Blader, ontdek en speel af waar jij wilt.</p><a class="text-link" href="#features"><span data-nl="Ontdek wat je ermee kunt" data-en="Explore what you can do">Ontdek wat je ermee kunt</span><span aria-hidden="true">→</span></a></div>
-          <div class="library-preview">
-            <div class="preview-blur"></div>
-            <div class="preview-bar"><span class="preview-logo"><b>R</b> ReelStreamer</span><span class="preview-search"><i>⌕</i><span data-nl="Zoek films, series en meer" data-en="Search movies, series and more">Zoek films, series en meer</span></span><span class="preview-user">R</span></div>
-            <div class="preview-caption"><span data-nl="ONTDEK JE VOLGENDE FAVORIET" data-en="DISCOVER YOUR NEXT FAVORITE">ONTDEK JE VOLGENDE FAVORIET</span><b data-nl="Een verhaal begint hier." data-en="Every story starts here.">Een verhaal begint hier.</b></div>
-            <div class="poster-row">
-              <div class="cover cover-one"><span>01 / FEATURE</span><b>THE<br />LAST<br />LIGHT</b><small>AN ADVENTURE BEGINS</small></div>
-              <div class="cover cover-two"><span>02 / DRAMA</span><b>QUIET<br />TIDES</b><small>WHERE THE SEA REMEMBERS</small></div>
-              <div class="cover cover-three"><span>03 / SERIES</span><b>OTHER<br />WORLDS</b><small>SEASON ONE · 8 EPISODES</small></div>
-              <div class="cover cover-four"><span>04 / CLASSIC</span><b>NO<br />TURNING<br />BACK</b><small>A REELSTREAMER ORIGINAL</small></div>
-            </div>
-            <div class="preview-footer"><span><i></i><span data-nl="Jouw server · jouw bibliotheek" data-en="Your server · your library">Jouw server · jouw bibliotheek</span></span><span>REELSTREAMER <b>✳</b></span></div>
-          </div>
-        </div>
-      </section>
-
-      <section class="features-section section-wrap" id="features">
-        <div class="section-intro"><span class="section-kicker" data-nl="MEER DAN KIJKEN" data-en="MORE THAN WATCHING">MEER DAN KIJKEN</span><h2 data-nl="Jouw media,&#10;helemaal op jouw maat." data-en="Your media,&#10;made to fit you.">Jouw media,<br />helemaal op jouw maat.</h2><p data-nl="ReelStreamer brengt je collectie en je favoriete manier van kijken samen." data-en="ReelStreamer brings your collection and your favorite way to enjoy it together.">ReelStreamer brengt je collectie en je favoriete manier van kijken samen.</p></div>
-        <div class="feature-grid">
-          <article class="feature-card feature-wide"><div class="feature-art art-library"><div class="art-stack stack-back"></div><div class="art-stack stack-mid"></div><div class="art-stack stack-front"><span>FILM · SERIE · MUZIEK</span><b>Everything<br />in its place.</b><i>▤ &nbsp; ◉ &nbsp; ♫ &nbsp; ▣</i></div></div><div class="feature-copy"><span class="feature-number">01 / LIBRARY</span><h3 data-nl="Eén bibliotheek. Al je verhalen." data-en="One library. All your stories.">Eén bibliotheek. Al je verhalen.</h3><p data-nl="Films, series, muziek en strips komen samen in een overzicht dat prettig doorzoekt en makkelijk bij te houden is." data-en="Movies, series, music and comics come together in a library that is easy to browse and simple to manage.">Films, series, muziek en strips komen samen in een overzicht dat prettig doorzoekt en makkelijk bij te houden is.</p></div></article>
-          <article class="feature-card"><div class="feature-icon icon-play">▶</div><span class="feature-number">02 / PLAY</span><h3 data-nl="Druk op play." data-en="Just press play.">Druk op play.</h3><p data-nl="Speel af in je browser. Je bibliotheek staat klaar op de apparaten in je eigen netwerk." data-en="Play right in your browser. Your library is ready on the devices in your own network.">Speel af in je browser. Je bibliotheek staat klaar op de apparaten in je eigen netwerk.</p><div class="play-visual"><span class="play-ring">▶</span><span class="play-wave"></span><i>00:42</i><b>01:48:16</b></div></article>
-          <article class="feature-card"><div class="feature-icon icon-own">✳</div><span class="feature-number">03 / YOURS</span><h3 data-nl="Jij hebt de regie." data-en="You are in control.">Jij hebt de regie.</h3><p data-nl="Draait op je eigen server. Jij kiest waar je bestanden staan en wie toegang krijgt." data-en="Runs on your own server. You choose where your files live and who gets access.">Draait op je eigen server. Jij kiest waar je bestanden staan en wie toegang krijgt.</p><div class="own-visual"><div><i>●</i><b>YOUR SERVER</b><small data-nl="Jouw netwerk" data-en="Your network">Jouw netwerk</small></div><span>⇄</span><div><i>◈</i><b>YOUR DEVICES</b><small>TV · LAPTOP · MOBILE</small></div></div></article>
-          <article class="feature-card feature-wide feature-bottom"><div class="feature-art art-plugins"><div class="plugin-tile tile-red">S</div><div class="plugin-tile tile-blue">⌕</div><div class="plugin-tile tile-gold">♫</div><div class="plugin-tile tile-violet">◉</div><div class="plugin-line"><i></i><i></i><i></i><i></i></div></div><div class="feature-copy"><span class="feature-number">04 / MAKE IT YOURS</span><h3 data-nl="Breid uit wanneer je wilt." data-en="Add more when you want.">Breid uit wanneer je wilt.</h3><p data-nl="Koppel onder andere SABnzbd en voeg met plugins functies toe die passen bij jouw manier van werken." data-en="Connect tools like SABnzbd and add plugin features that fit the way you like to work.">Koppel onder andere SABnzbd en voeg met plugins functies toe die passen bij jouw manier van werken.</p></div></article>
-        </div>
-      </section>
-
-      <section class="platform-section" id="install">
-        <div class="section-wrap platform-layout"><div class="platform-copy"><span class="section-kicker" data-nl="THUIS OP JOUW SYSTEEM" data-en="AT HOME ON YOUR SYSTEM">THUIS OP JOUW SYSTEEM</span><h2 data-nl="Jouw server.&#10;Jouw keuze." data-en="Your server.&#10;Your choice.">Jouw server.<br />Jouw keuze.</h2><p data-nl="Begin op Windows, Linux, Docker of Proxmox. Open daarna ReelStreamer op je eigen netwerk en verbind je eigen nieuwsserver." data-en="Get started on Windows, Linux, Docker or Proxmox. Then open ReelStreamer on your network and connect your news server.">Begin op Windows, Linux, Docker of Proxmox. Open daarna ReelStreamer op je eigen netwerk en verbind je eigen nieuwsserver.</p><a class="button button-primary" href="https://github.com/ReelStreamer/ReelStreamer/releases" target="_blank" rel="noreferrer"><span data-nl="Bekijk downloads" data-en="Explore downloads">Bekijk downloads</span><span aria-hidden="true">↗</span></a></div><div class="platform-list"><a class="platform-item" href="https://github.com/ReelStreamer/ReelStreamer/releases" target="_blank" rel="noreferrer"><span class="platform-icon">⊞</span><span><b>Windows</b><small>x64 · Installer or portable app</small></span><span class="platform-arrow">↗</span></a><a class="platform-item" href="https://github.com/ReelStreamer/ReelStreamer/releases" target="_blank" rel="noreferrer"><span class="platform-icon">⌘</span><span><b>Linux</b><small>x64 &amp; ARM64</small></span><span class="platform-arrow">↗</span></a><a class="platform-item" href="https://github.com/ReelStreamer/ReelStreamer#docker" target="_blank" rel="noreferrer"><span class="platform-icon">▦</span><span><b>Docker</b><small data-nl="Voor Linux en Docker Desktop" data-en="For Linux and Docker Desktop">Voor Linux en Docker Desktop</small></span><span class="platform-arrow">↗</span></a><a class="platform-item" href="https://github.com/ReelStreamer/ReelStreamer#proxmox-een-nieuwe-lxc-maken" target="_blank" rel="noreferrer"><span class="platform-icon">◫</span><span><b>Proxmox</b><small data-nl="Eenvoudig in een LXC" data-en="Easy LXC installation">Eenvoudig in een LXC</small></span><span class="platform-arrow">↗</span></a><div class="platform-note"><span>i</span><p data-nl="ReelStreamer heeft een eigen server nodig. De server draait op jouw systeem; deze website is helemaal statisch." data-en="ReelStreamer needs its own server. The server runs on your system; this website is completely static.">ReelStreamer heeft een eigen server nodig. De server draait op jouw systeem; deze website is helemaal statisch.</p></div></div></div>
-      </section>
-
-      <section class="closing-cta section-wrap"><div class="closing-glow"></div><span class="section-kicker" data-nl="KLAAR OM TE ONTDEKKEN?" data-en="READY TO EXPLORE?">KLAAR OM TE ONTDEKKEN?</span><h2 data-nl="De volgende film&#10;begint bij jou." data-en="Your next story&#10;starts at home.">De volgende film<br />begint bij jou.</h2><p data-nl="Gratis, open source en gemaakt voor je eigen thuisnetwerk." data-en="Free, open source and made for your home network.">Gratis, open source en gemaakt voor je eigen thuisnetwerk.</p><a class="button button-primary" href="https://github.com/ReelStreamer/ReelStreamer/releases" target="_blank" rel="noreferrer"><span data-nl="Haal ReelStreamer op" data-en="Get ReelStreamer">Haal ReelStreamer op</span><span aria-hidden="true">↗</span></a><span class="cta-footnote" data-nl="Bekijk de code, documentatie en nieuwste release op GitHub." data-en="Explore the code, documentation and latest release on GitHub.">Bekijk de code, documentatie en nieuwste release op GitHub.</span></section>
-    </main>
-
-    <footer class="site-footer section-wrap"><a class="footer-brand" href="#top"><img src="./assets/reelstreamer.svg" alt="ReelStreamer" /></a><span data-nl="Jouw media. Jouw server. Jouw manier." data-en="Your media. Your server. Your way.">Jouw media. Jouw server. Jouw manier.</span><div><a href="https://github.com/ReelStreamer/ReelStreamer" target="_blank" rel="noreferrer">GitHub ↗</a><small>© <span id="year"></span> ReelStreamer</small></div></footer>
-    <script src="./script.js" defer></script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReelStreamer · Je eigen mediabibliotheek</title>
+<meta name="description" content="Stream films en series van Usenet, luister muziek en lees boeken en strips in je browser. Installeer ReelStreamer op je eigen server.">
+<meta name="theme-color" content="#0b1021"><meta property="og:image" content="https://reelstreamer.github.io/website/assets/films.png">
+<link rel="icon" href="assets/reelstreamer.svg"><link rel="stylesheet" href="styles.css">
+<script src="versie.js" defer></script><script src="script.js" defer></script>
+</head>
+<body id="top">
+<header class="site-header">
+<a class="brand" href="#top"><img src="assets/reelstreamer.svg" alt="ReelStreamer"></a>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu ☰</button>
+<nav id="links"><a href="#experience"><span data-en="Tour">Rondleiding</span></a><a href="#install"><span data-en="Install">Installeren</span></a><a href="handleiding/"><span data-en="Guide (NL)">Handleiding</span></a><a href="https://github.com/ReelStreamer/ReelStreamer">GitHub ↗</a><button id="taal" lang="en">EN</button></nav>
+</header>
+<main>
+<section class="hero wrap">
+<div><small>ReelStreamer &nbsp; / &nbsp; Open source</small>
+<h1><span data-en="Your own">Je eigen</span><br><em><span data-en="home cinema.">thuisbioscoop.</span></em></h1>
+<p><span data-en="Stream movies and series from Usenet, listen to music and read books and comics in your browser. Hosted on your own server.">Stream films en series van Usenet, luister naar muziek en lees boeken en strips. Alles in je browser, vanaf je eigen server.</span></p>
+<div class="actions"><a class="primary" href="#install"><span data-en="Free install">Gratis installeren</span> ↓</a><a class="glass" href="handleiding/"><span data-en="Guide (NL)">Handleiding</span> →</a></div>
+<a class="version stable" href="https://github.com/ReelStreamer/ReelStreamer/releases/latest"><span data-en="Stable release">Stabiele versie</span> <b></b> ↗</a>
+</div>
+<a class="hero-shot glass" href="assets/films.png" target="_blank" rel="noopener"><img src="assets/films.png" width="2820" height="1770" alt="ReelStreamer · Films"><span><span data-en="Enlarge movie view">Filmoverzicht vergroten</span> ↗</span></a>
+</section>
+<section class="wrap tour" id="experience">
+<small>01 &nbsp; / &nbsp; <span data-en="Tour">Rondleiding</span></small>
+<h2><span data-en="Explore ReelStreamer">Ontdek ReelStreamer</span></h2>
+<div class="tour-layout" id="features">
+<div class="choices"><button data-id="spotdetail" aria-pressed="true" aria-controls="demo"><strong><span data-en="Movies and series">Films en series</span></strong><span data-en="Compare releases, explore the cast and choose an episode.">Vergelijk versies, bekijk de cast en kies een aflevering.</span></button>
+<button data-id="demo-nummers" aria-pressed="false" aria-controls="demo"><strong><span data-en="Music">Muziek</span></strong><span data-en="Start an album and keep listening while you browse.">Start een album en luister verder terwijl je door je bibliotheek bladert.</span></button>
+<button data-id="boekvenster" aria-pressed="false" aria-controls="demo"><strong><span data-en="Books and comics">Boeken en strips</span></strong><span data-en="Read an EPUB or browse a comic. Your browser remembers your place.">Open een EPUB of blader door een strip. Je browser onthoudt waar je was.</span></button>
+<button data-id="plugins" aria-pressed="false" aria-controls="demo"><strong><span data-en="Plugins">Plugins</span></strong><span data-en="Connect local folders, Kodi, Plex or SABnzbd.">Koppel je eigen mediamappen, Kodi, Plex of SABnzbd.</span></button></div>
+<div class="glass preview" id="demo">
+<a id="full" href="handleiding/beelden/spotdetail.png" target="_blank" rel="noopener"><img id="shot" loading="lazy" src="handleiding/beelden/spotdetail.png" alt="ReelStreamer · High Country"></a>
+<div><a id="lesson" href="handleiding/#spotdetail"><span data-en="Read the guide (NL)">Lees de uitleg</span> →</a><a id="zoom" href="handleiding/beelden/spotdetail.png" target="_blank" rel="noopener"><span data-en="Enlarge">Vergroten</span> ↗</a></div>
+</div></div></section>
+<section class="wrap" id="install">
+<small>02 &nbsp; / &nbsp; <span data-en="Installation">Installatie</span></small>
+<h2><span data-en="Choose your platform">Kies je platform</span></h2>
+<p><span data-en="Install the server on one device. Then open the web app and enter your Usenet provider details.">Installeer de server op één apparaat. Open daarna de webapp en vul de gegevens van je Usenet-provider in.</span></p>
+<div class="platforms"><a class="glass" href="https://github.com/ReelStreamer/ReelStreamer/releases/latest"><strong>Windows ↗</strong>x64 · Installer / ZIP</a><a class="glass" href="https://github.com/ReelStreamer/ReelStreamer/releases/latest"><strong>Linux ↗</strong>x64 / ARM64</a><a class="glass" href="https://github.com/ReelStreamer/ReelStreamer#docker"><strong>Docker ↗</strong>Linux / Docker Desktop</a><a class="glass" href="https://github.com/ReelStreamer/ReelStreamer#proxmox-een-nieuwe-lxc-maken"><strong>Proxmox ↗</strong>LXC</a></div>
+<div class="actions"><a class="primary" href="handleiding/#installatie"><span data-en="Setup guide (NL)">Eerste installatie</span> →</a><a class="glass" href="handleiding/#instelling-verbindingen"><span data-en="News server guide (NL)">Nieuwsserver instellen</span> →</a></div>
+<div class="releases"><a class="stable" href="https://github.com/ReelStreamer/ReelStreamer/releases/latest"><span data-en="Stable release">Stabiele versie</span> <b></b> ↗</a><a id="preview" href="https://github.com/ReelStreamer/ReelStreamer/releases"><span data-en="Pre-release">Testversie</span> <b></b> ↗</a><a id="commit" href="https://github.com/ReelStreamer/ReelStreamer/commits/main"><span data-en="Latest change">Laatste wijziging</span> <b></b> ↗</a></div>
+</section>
+<section class="wrap help"><small>03 &nbsp; / &nbsp; <span data-en="Help">Hulp</span></small><h2><span data-en="Frequently asked questions">Veelgestelde vragen</span></h2>
+<details><summary><span data-en="What do I need?">Wat heb ik nodig?</span></summary><p><span data-en="A computer or server running while you watch, a browser and a news provider subscription for Usenet. The software is free. Your provider may charge a fee.">Een computer of server die aanstaat wanneer je kijkt, een browser en voor Usenet een abonnement bij een nieuwsprovider. De software is gratis. Een provider kan kosten rekenen.</span></p></details>
+<details><summary><span data-en="Where do I find my movies?">Waar vind ik mijn films?</span></summary><p><span data-en="Open Movies on your own ReelStreamer server to search the posts it retrieved. The Local Media plugin also lets you browse your own files.">Open je eigen ReelStreamer-server en kies Films. Je zoekt in de spots die je server heeft opgehaald. Met de plugin Lokale media kun je ook je eigen bestanden tonen.</span></p></details>
+<details><summary><span data-en="Can I start watching before the download finishes?">Kan ik kijken zonder eerst alles te downloaden?</span></summary><p><span data-en="Yes, if the video can stream directly. Some archives must be downloaded and extracted first. The progress screen shows the current step.">Ja, als de video rechtstreeks kan streamen. Bij sommige archieven haalt de server eerst de bestanden op en pakt ze uit. Het voortgangsscherm laat zien welke stap bezig is.</span></p></details>
+<details><summary><span data-en="Can I share my library at home?">Kan ik mijn bibliotheek delen met huisgenoten?</span></summary><p><span data-en="Create an account for each person. Assign the User role to viewers and reserve Administrator for people managing the server and accounts.">Maak een eigen account per persoon. Geef kijkers de rol Gebruiker en reserveer Beheerder voor wie de server en accounts beheert.</span></p></details>
+<div class="actions"><a class="primary" href="handleiding/"><span data-en="Browse the guide (NL)">Doorzoek de handleiding</span> →</a><a class="glass" href="handleiding/ReelStreamer-handleiding.pdf" data-pdf download><span data-en="Download PDF (NL)">Download de pdf</span> ↓</a></div>
+</section>
+</main><footer class="wrap"><span>© ReelStreamer</span><a href="https://github.com/ReelStreamer/ReelStreamer/issues"><span data-en="Report an issue">Probleem melden</span> ↗</a><a href="#top"><span data-en="Back to top">Naar boven</span> ↑</a></footer>
+</body></html>
