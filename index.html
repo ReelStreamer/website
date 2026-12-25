@@ -28,14 +28,25 @@
 <small>01 &nbsp; / &nbsp; <span data-en="Tour">Rondleiding</span></small>
 <h2><span data-en="Explore ReelStreamer">Ontdek ReelStreamer</span></h2>
 <div class="tour-layout" id="features">
-<div class="choices"><button data-id="spotdetail" aria-pressed="true" aria-controls="demo"><strong><span data-en="Movies and series">Films en series</span></strong><span data-en="Compare releases, explore the cast and choose an episode.">Vergelijk versies, bekijk de cast en kies een aflevering.</span></button>
-<button data-id="demo-nummers" aria-pressed="false" aria-controls="demo"><strong><span data-en="Music">Muziek</span></strong><span data-en="Start an album and keep listening while you browse.">Start een album en luister verder terwijl je door je bibliotheek bladert.</span></button>
-<button data-id="boekvenster" aria-pressed="false" aria-controls="demo"><strong><span data-en="Books and comics">Boeken en strips</span></strong><span data-en="Read an EPUB or browse a comic. Your browser remembers your place.">Open een EPUB of blader door een strip. Je browser onthoudt waar je was.</span></button>
-<button data-id="plugins" aria-pressed="false" aria-controls="demo"><strong><span data-en="Plugins">Plugins</span></strong><span data-en="Connect local folders, Kodi, Plex or SABnzbd.">Koppel je eigen mediamappen, Kodi, Plex of SABnzbd.</span></button></div>
+<div class="choices"><button data-id="allespots" data-src="assets/alles.png" aria-pressed="true" aria-controls="demo"><span data-en="All posts">Alles</span><span hidden data-en="Browse the newest posts across all categories.">Bekijk de nieuwste spots uit alle categorieën.</span></button>
+<button data-id="zoeken" data-src="assets/films.png" aria-pressed="false" aria-controls="demo"><span data-en="Movies">Films</span><span hidden data-en="Filter by resolution, genre and subtitles.">Filter op resolutie, genre en ondertiteling.</span></button>
+<button data-id="seriefilter" data-src="assets/series.png" aria-pressed="false" aria-controls="demo"><span data-en="Series">Series</span><span hidden data-en="Group versions and find a season or episode.">Groepeer versies en zoek een seizoen of aflevering.</span></button>
+<button data-id="nummers" data-src="assets/muziek.png" aria-pressed="false" aria-controls="demo"><span data-en="Music">Muziek</span><span hidden data-en="Choose a genre or format and open an album.">Kies een genre of formaat en open een album.</span></button>
+<button data-id="demo-nummers" data-src="assets/album.png" aria-pressed="false" aria-controls="demo"><span data-en="Album">Album</span><span hidden data-en="Pick a track or use Play all to start the entire album.">Kies een nummer of start het hele album met Alles afspelen.</span></button>
+<button data-id="muziekbalk" data-src="assets/speler.png" aria-pressed="false" aria-controls="demo"><span data-en="Music player">Muziekspeler</span><span hidden data-en="Keep browsing and control playback at the bottom of the screen.">Blader verder terwijl je luistert. Bedien de muziek onderaan het scherm.</span></button>
+<button data-id="videomeer" data-src="assets/video.png" aria-pressed="false" aria-controls="demo"><span data-en="Video player">Videospeler</span><span hidden data-en="Open More for extra options or Close to go back.">Open Meer voor extra opties of kies Sluiten om terug te gaan.</span></button>
+<button data-id="instelling-speler" data-src="assets/persoonlijke-instellingen.png" aria-pressed="false" aria-controls="demo"><span data-en="Preferences">Voorkeuren</span><span hidden data-en="Set your preferred subtitle language.">Stel je voorkeurstaal voor ondertiteling in.</span></button>
+<button data-id="gebruikers" data-src="assets/gebruikers.png" aria-pressed="false" aria-controls="demo"><span data-en="Users">Gebruikers</span><span hidden data-en="Create an account and choose who can manage the server.">Maak een account en kies wie de server mag beheren.</span></button>
+<button data-id="spotdetail" data-src="assets/alles.png" aria-pressed="false" aria-controls="demo"><span data-en="Details">Detailpagina</span><span hidden data-en="Compare versions and explore the cast and trailer.">Vergelijk versies en bekijk de cast en de trailer.</span></button>
+<button data-id="meerzoalsdit" data-src="handleiding/beelden/meerzoalsdit.png" aria-pressed="false" aria-controls="demo"><span data-en="Similar titles">Meer zoals dit</span><span hidden data-en="Discover similar titles available in your posts.">Ontdek vergelijkbare titels die ook in je spots staan.</span></button>
+<button data-id="nzbarchief" data-src="handleiding/beelden/nzbarchief.png" aria-pressed="false" aria-controls="demo"><span data-en="Files">Bestanden</span><span hidden data-en="Check which files are listed in the NZB.">Controleer welke bestanden er in de NZB staan.</span></button>
+</div>
 <div class="glass preview" id="demo">
-<a id="full" href="handleiding/beelden/spotdetail.png" target="_blank" rel="noopener"><img id="shot" loading="lazy" src="handleiding/beelden/spotdetail.png" alt="ReelStreamer · High Country"></a>
-<div><a id="lesson" href="handleiding/#spotdetail"><span data-en="Read the guide (NL)">Lees de uitleg</span> →</a><a id="zoom" href="handleiding/beelden/spotdetail.png" target="_blank" rel="noopener"><span data-en="Enlarge">Vergroten</span> ↗</a></div>
-</div></div></section>
+<a id="full" href="assets/alles.png" target="_blank" rel="noopener"><img id="shot" loading="lazy" src="assets/alles.png" alt="ReelStreamer · Alles"></a>
+<p id="caption" aria-live="polite">Bekijk de nieuwste spots uit alle categorieën.</p>
+<div><a id="lesson" href="handleiding/#allespots"><span data-en="Read the guide (NL)">Lees de uitleg</span> →</a><a id="zoom" href="assets/alles.png" target="_blank" rel="noopener"><span data-en="Enlarge">Vergroten</span> ↗</a></div>
+</div></div>
+<div class="actions"><a class="glass" href="handleiding/#boekvenster"><span data-en="Books and comics (NL)">Boeken en strips</span> →</a><a class="glass" href="handleiding/#plugins">Plugins →</a></div></section>
 <section class="wrap" id="install">
 <small>02 &nbsp; / &nbsp; <span data-en="Installation">Installatie</span></small>
 <h2><span data-en="Choose your platform">Kies je platform</span></h2>

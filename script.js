@@ -20,8 +20,9 @@ document.querySelectorAll('[data-id]').forEach(btn => {
     btn.setAttribute('aria-pressed',true)
     const id = btn.dataset.id
     get('lesson').href = 'handleiding/#' + id
-    get('shot').alt = btn.querySelector('strong').textContent
-    get('shot').src = get('zoom').href = get('full').href = 'handleiding/beelden/' + id + '.png'
+    get('shot').alt = btn.firstElementChild.textContent
+    get('caption').textContent = btn.lastElementChild.textContent
+    get('shot').src = get('zoom').href = get('full').href = btn.dataset.src
   }
 })
 get('taal').onclick = () => {
