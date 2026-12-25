@@ -31,15 +31,15 @@ const current = fetch(feed('versie.json')).then(r => r.json()).then(v => {
   return v
 }).catch(() => null)
 
-const jellyfin = document.querySelector('[data-plugin="jellyfin"]')
-if(jellyfin){
+const jellyfin = document.querySelectorAll('[data-plugin="jellyfin"]')
+if(jellyfin.length){
   fetch('https://raw.githubusercontent.com/ReelStreamer/ReelRecievers/main/JellyfinReelReciever/manifest.json',{cache:'no-cache'})
     .then(response => response.json())
     .then(manifest => {
       const plugin = manifest.find(entry => entry.name === 'JellyfinReelReciever')
       const asset = plugin?.versions?.[0]?.sourceUrl
       if(asset?.startsWith('https://github.com/ReelStreamer/ReelRecievers/releases/download/') && asset.endsWith('.zip')){
-        jellyfin.href = asset
+        jellyfin.forEach(link => link.href = asset)
       }
     }).catch(() => console.warn('Jellyfin gebruikt de meegeleverde downloadlink'))
 }

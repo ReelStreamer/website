@@ -9,4 +9,4 @@ li::marker,li a,p a,summary{color:var(--cyan)}
 li a,p a{text-decoration:underline}
 .url{display:block;overflow-wrap:anywhere;background:#020b2088;padding:.9rem;margin:.75rem 0;border-radius:10px}
 details{border-top:1px solid var(--line);padding-top:1rem}
-@media(max-width:600px){.platforms{grid-template-columns:repeat(2,minmax(0,1fr))}.platforms a{padding:.75rem;font-size:.81rem}}
+@media(max-width:600px){.platforms{grid-template-columns:repeat(2,minmax(0,1fr))}.downloads .glass{padding:.7rem}.downloads a{padding:.65rem 0;font-size:.85rem}}
