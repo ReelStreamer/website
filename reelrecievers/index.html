@@ -6,6 +6,7 @@
 <meta name="description" content="Bekijk films uit ReelStreamer in je eigen mediabibliotheek. Volg de stappen voor Jellyfin, Kodi, Emby of Plex en test je eerste film.">
 <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="pagina.css">
 <link rel="icon" href="../assets/reelstreamer.svg">
+<script defer src="../versie.js"></script>
 </head>
 <body id="top">
 <header class="site-header"><a href="../" class="brand"><img src="../assets/reelstreamer.svg" alt="ReelStreamer"></a><a href="../handleiding/#plugins">Handleiding →</a></header>
@@ -24,6 +25,7 @@
 <section class="glass" id="jellyfin">
 <small>01 &nbsp; / &nbsp; Beschikbaar via de catalogus</small>
 <h2>Jellyfin</h2>
+<div class="actions"><a class="primary" data-plugin="jellyfin" href="https://github.com/ReelStreamer/ReelRecievers/releases/download/jellyfinreelreciever-v2026.12.15.2/jellyfinreelreciever_2026.12.15.2.zip">↓ JellyfinReelReciever · ZIP</a></div>
 <p>Met JellyfinReelReciever zoek je vanuit Jellyfin in ReelStreamer. De plugin zet een klein <code>.strm</code>-bestand in je bibliotheek. Dat bestand vertelt Jellyfin waar het de film kan afspelen. Zo hoef je de hele film niet vooraf in die map op te slaan.</p>
 <ol>
 <li>Open het Jellyfin-dashboard en ga naar <b>Plug-ins → Repositories → +</b>. Vul als naam <b>ReelStreamer</b> in en plak het volgende adres.
@@ -38,6 +40,7 @@
 <section class="glass" id="kodi">
 <small>02 &nbsp; / &nbsp; Plugin in ReelStreamer</small>
 <h2>Kodi</h2>
+<div class="actions"><a class="primary" data-plugin="kodi" href="https://github.com/ReelStreamer/ReelStreamer/releases/download/v2026.12.24.2/plugin-kodistreamer-2026.12.24.2.zip">↓ KodiStreamer · ZIP</a></div>
 <p>Met KodiStreamer stuur je een film of serie vanuit een spot naar Kodi. ReelStreamer schrijft de verwijzing naar een gedeelde map en kan Kodi vragen de bibliotheek te vernieuwen.</p>
 <ol>
 <li>Open <a href="../handleiding/#pluginbeheer">Pluginbeheer</a> in ReelStreamer en schakel <b>KodiStreamer</b> in. Kies een <b>Bibliotheekmap</b> waarin ReelStreamer mag schrijven en die Kodi kan lezen.</li>
@@ -61,6 +64,7 @@
 <section class="glass" id="plex">
 <small>04 &nbsp; / &nbsp; Plugin in ReelStreamer</small>
 <h2>Plex</h2>
+<div class="actions"><a class="primary" data-plugin="plex" href="https://github.com/ReelStreamer/ReelStreamer/releases/download/v2026.12.24.2/plugin-plexstreamer-2026.12.24.2.zip">↓ PlexStreamer · ZIP</a></div>
 <p>Met PlexStreamer ziet Plex je gekozen films als videobestanden in een virtuele map. Je gebruikt twee mappen. ReelStreamer bewaart de verwijzingen in de bronmap. Plex leest de films via het koppelpunt.</p>
 <ol>
 <li>Schakel <b>PlexStreamer</b> in via Pluginbeheer. Kies een <b>Bronmap met streambestanden</b> en vul het <b>ReelStreamer-adres</b> in.</li>

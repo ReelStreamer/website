@@ -72,3 +72,6 @@ section.wrap{padding:3rem 0}
 .downloads a{display:block;padding:.6rem 0;border-radius:0;color:var(--cyan)}
 .downloads a+a{border-top:1px solid var(--line)}
 .downloads a:hover{color:white;text-decoration:underline}
+
+#reelrecievers{margin:2em 0 .4em;font-size:1.75rem}
+[data-plugin]{overflow-wrap:anywhere}

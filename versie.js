@@ -17,6 +17,10 @@ const current = fetch(feed('versie.json')).then(r => r.json()).then(v => {
     const base = '/releases/download/'+tag+'/reelstreamer-'
     update(selector,tag,base+match[1]+'-x64.msi')
     if(selector === '.stable'){
+      for(const player of ['kodi','plex']){
+        update('[data-plugin="'+player+'"]',tag,
+          '/releases/download/'+tag+'/plugin-'+player+'streamer-'+match[1]+'.zip')
+      }
       document.querySelectorAll('[data-file]').forEach(a => {
         a.href = repository + base + tag + '-' + a.dataset.file
       })
@@ -26,3 +30,16 @@ const current = fetch(feed('versie.json')).then(r => r.json()).then(v => {
   document.querySelectorAll('[data-pdf]').forEach(a => a.href = feed('ReelStreamer-handleiding.pdf'))
   return v
 }).catch(() => null)
+
+const jellyfin = document.querySelector('[data-plugin="jellyfin"]')
+if(jellyfin){
+  fetch('https://raw.githubusercontent.com/ReelStreamer/ReelRecievers/main/JellyfinReelReciever/manifest.json',{cache:'no-cache'})
+    .then(response => response.json())
+    .then(manifest => {
+      const plugin = manifest.find(entry => entry.name === 'JellyfinReelReciever')
+      const asset = plugin?.versions?.[0]?.sourceUrl
+      if(asset?.startsWith('https://github.com/ReelStreamer/ReelRecievers/releases/download/') && asset.endsWith('.zip')){
+        jellyfin.href = asset
+      }
+    }).catch(() => console.warn('Jellyfin gebruikt de meegeleverde downloadlink'))
+}
