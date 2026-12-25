@@ -30,3 +30,20 @@ get('taal').onclick = () => {
   try { localStorage.setItem('language',document.documentElement.lang) } catch {}
 }
 try { if(localStorage.getItem('language') === 'en') language('en') } catch {}
+
+// Raw GitHub toont YAML als tekst. Download het als bestand vanaf de eigen pagina.
+get('compose').onclick = async event => {
+  event.preventDefault()
+  const source = event.currentTarget
+  try {
+    const response = await fetch(source.href)
+    if(!response.ok) throw new Error(response.status)
+    const link = document.createElement('a')
+    link.href = URL.createObjectURL(await response.blob())
+    link.download = source.download
+    link.click()
+    setTimeout(() => URL.revokeObjectURL(link.href),60000)
+  } catch {
+    location.href = source.href
+  }
+}

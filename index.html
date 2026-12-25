@@ -20,7 +20,7 @@
 <h1><span data-en="Your own">Je eigen</span><br><em><span data-en="home cinema.">thuisbioscoop.</span></em></h1>
 <p><span data-en="Stream movies and series from Usenet, listen to music and read books and comics in your browser. Hosted on your own server.">Stream films en series van Usenet, luister naar muziek en lees boeken en strips. Alles in je browser, vanaf je eigen server.</span></p>
 <div class="actions"><a class="primary" href="#install"><span data-en="Free install">Gratis installeren</span> ↓</a><a class="glass" href="handleiding/"><span data-en="Guide (NL)">Handleiding</span> →</a></div>
-<a class="version stable" href="https://github.com/ReelStreamer/ReelStreamer/releases/latest"><span data-en="Stable release">Stabiele versie</span> <b></b> ↗</a>
+<a class="version stable" href="https://github.com/ReelStreamer/ReelStreamer/releases/download/v2026.12.24.2/reelstreamer-2026.12.24.2-x64.msi"><span data-en="Stable release">Stabiele versie</span> <b></b> · Windows MSI ↓</a>
 </div>
 <a class="hero-shot glass" href="assets/films.png" target="_blank" rel="noopener"><img src="assets/films.png" width="2820" height="1770" alt="ReelStreamer · Films"><span><span data-en="Enlarge movie view">Filmoverzicht vergroten</span> ↗</span></a>
 </section>
@@ -52,9 +52,22 @@
 <small>02 &nbsp; / &nbsp; <span data-en="Installation">Installatie</span></small>
 <h2><span data-en="Choose your platform">Kies je platform</span></h2>
 <p><span data-en="Install the server on one device. Then open the web app and enter your Usenet provider details.">Installeer de server op één apparaat. Open daarna de webapp en vul de gegevens van je Usenet-provider in.</span></p>
-<div class="platforms"><a class="glass" href="https://github.com/ReelStreamer/ReelStreamer/releases/latest"><strong>Windows ↗</strong>x64 · Installer / ZIP</a><a class="glass" href="https://github.com/ReelStreamer/ReelStreamer/releases/latest"><strong>Linux ↗</strong>x64 / ARM64</a><a class="glass" href="https://github.com/ReelStreamer/ReelStreamer#docker"><strong>Docker ↗</strong>Linux / Docker Desktop</a><a class="glass" href="https://github.com/ReelStreamer/ReelStreamer#proxmox-een-nieuwe-lxc-maken"><strong>Proxmox ↗</strong>LXC</a></div>
+<div class="platforms downloads">
+<div class="glass"><strong>Windows</strong>
+<a class="stable" href="https://github.com/ReelStreamer/ReelStreamer/releases/download/v2026.12.24.2/reelstreamer-2026.12.24.2-x64.msi">↓ x64 · MSI</a>
+<a data-file="win-x64.zip" href="https://github.com/ReelStreamer/ReelStreamer/releases/download/v2026.12.24.2/reelstreamer-v2026.12.24.2-win-x64.zip">↓ x64 · ZIP</a></div>
+<div class="glass"><strong>Linux</strong>
+<a data-file="linux-x64.tar.gz" href="https://github.com/ReelStreamer/ReelStreamer/releases/download/v2026.12.24.2/reelstreamer-v2026.12.24.2-linux-x64.tar.gz">↓ x64 · tar.gz</a>
+<a data-file="linux-arm64.tar.gz" href="https://github.com/ReelStreamer/ReelStreamer/releases/download/v2026.12.24.2/reelstreamer-v2026.12.24.2-linux-arm64.tar.gz">↓ ARM64 · tar.gz</a></div>
+<div class="glass"><strong>Docker</strong>
+<a id="compose" href="https://raw.githubusercontent.com/ReelStreamer/ReelStreamer/main/docker-compose.yml" download="docker-compose.yml">↓ Compose · YAML</a>
+<a href="https://github.com/ReelStreamer/ReelStreamer#docker"><span data-en="Instructions">Instructies</span> ↗</a></div>
+<div class="glass"><strong>Proxmox</strong>
+<a href="https://github.com/ReelStreamer/ReelStreamer/releases/latest/download/ReelStreamer-lxc.sh">↓ LXC · script</a>
+<a href="https://github.com/ReelStreamer/ReelStreamer#proxmox-een-nieuwe-lxc-maken"><span data-en="Instructions">Instructies</span> ↗</a></div>
+</div>
 <div class="actions"><a class="primary" href="handleiding/#installatie"><span data-en="Setup guide (NL)">Eerste installatie</span> →</a><a class="glass" href="handleiding/#instelling-verbindingen"><span data-en="News server guide (NL)">Nieuwsserver instellen</span> →</a></div>
-<div class="releases"><a class="stable" href="https://github.com/ReelStreamer/ReelStreamer/releases/latest"><span data-en="Stable release">Stabiele versie</span> <b></b> ↗</a><a id="preview" href="https://github.com/ReelStreamer/ReelStreamer/releases"><span data-en="Pre-release">Testversie</span> <b></b> ↗</a><a id="commit" href="https://github.com/ReelStreamer/ReelStreamer/commits/main"><span data-en="Latest change">Laatste wijziging</span> <b></b> ↗</a></div>
+<div class="releases"><a class="stable" href="https://github.com/ReelStreamer/ReelStreamer/releases/download/v2026.12.24.2/reelstreamer-2026.12.24.2-x64.msi"><span data-en="Stable release">Stabiele versie</span> <b></b> · Windows MSI ↓</a><a id="preview" href="https://github.com/ReelStreamer/ReelStreamer/releases/download/pc-v2026.12.16.5/reelstreamer-2026.12.16.5-x64.msi"><span data-en="Pre-release">Testversie</span> <b></b> · Windows MSI ↓</a><a id="commit" href="https://github.com/ReelStreamer/ReelStreamer/commits/main"><span data-en="Latest change">Laatste wijziging</span> <b></b> ↗</a></div>
 </section>
 <section class="wrap help"><small>03 &nbsp; / &nbsp; <span data-en="Help">Hulp</span></small><h2><span data-en="Frequently asked questions">Veelgestelde vragen</span></h2>
 <details><summary><span data-en="What do I need?">Wat heb ik nodig?</span></summary><p><span data-en="A computer or server running while you watch, a browser and a news provider subscription for Usenet. The software is free. Your provider may charge a fee.">Een computer of server die aanstaat wanneer je kijkt, een browser en voor Usenet een abonnement bij een nieuwsprovider. De software is gratis. Een provider kan kosten rekenen.</span></p></details>

@@ -67,3 +67,8 @@ section.wrap{padding:3rem 0}
 
 .receivers{display:block;padding:1.6rem;margin-top:1rem}
 .receivers strong{margin:.4em 0;font-size:1.4rem}
+
+.downloads .glass{padding:1.15rem}
+.downloads a{display:block;padding:.6rem 0;border-radius:0;color:var(--cyan)}
+.downloads a+a{border-top:1px solid var(--line)}
+.downloads a:hover{color:white;text-decoration:underline}
