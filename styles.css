@@ -45,7 +45,7 @@ strong{display:block;font-size:1.17rem;color:white}
 .releases{gap:1.5rem}
 .help details{border-bottom:1px solid var(--line);padding:1.2em 0}
 .help summary{font-size:1.15em;font-weight:600}
-@media(max-width:900px){
+@media(max-width:1050px){
 #menu{display:block}
 #links{display:none;position:absolute;top:100%;left:0;right:0;background:#0e1833;padding:1.6rem;flex-direction:column}
 #menu[aria-expanded=true]+nav{display:flex}
@@ -60,7 +60,10 @@ section.wrap{padding:3rem 0}
 .choices{align-content:start;gap:.45rem}
 .choices button{padding:.62rem .9rem;border-radius:12px}
 #caption{margin:.75rem .4rem 0;font-size:1rem}
-@media(max-width:900px){
+@media(max-width:1050px){
 .choices{display:flex;flex-wrap:wrap}
 .choices button{padding:.45rem .7rem;font-size:.86rem}
 }
+
+.receivers{display:block;padding:1.6rem;margin-top:1rem}
+.receivers strong{margin:.4em 0;font-size:1.4rem}

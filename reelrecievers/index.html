@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReelRecievers · Jellyfin, Kodi, Emby en Plex koppelen</title>
+<meta name="description" content="Bekijk films uit ReelStreamer in je eigen mediabibliotheek. Volg de stappen voor Jellyfin, Kodi, Emby of Plex en test je eerste film.">
+<link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="pagina.css">
+<link rel="icon" href="../assets/reelstreamer.svg">
+</head>
+<body id="top">
+<header class="site-header"><a href="../" class="brand"><img src="../assets/reelstreamer.svg" alt="ReelStreamer"></a><a href="../handleiding/#plugins">Handleiding →</a></header>
+<main class="wrap">
+<section class="intro">
+<small>ReelStreamer &nbsp; / &nbsp; Koppelingen</small>
+<h1>ReelRecievers</h1>
+<p>Wil je een film uit ReelStreamer kijken op de tv? Voeg de titel toe aan je eigen mediabibliotheek. Je kiest de film daarna in de app die je al gebruikt. Laat ReelStreamer tijdens het kijken aanstaan.</p>
+<nav class="platforms" aria-label="Kies je mediaprogramma">
+<a class="glass" href="#jellyfin"><strong>Jellyfin ↓</strong>Plugin voor Jellyfin</a>
+<a class="glass" href="#kodi"><strong>Kodi ↓</strong>Via KodiStreamer</a>
+<a class="glass" href="#emby"><strong>Emby ↓</strong>Experimentele plugin</a>
+<a class="glass" href="#plex"><strong>Plex ↓</strong>Via PlexStreamer</a>
+</nav>
+</section>
+<section class="glass" id="jellyfin">
+<small>01 &nbsp; / &nbsp; Beschikbaar via de catalogus</small>
+<h2>Jellyfin</h2>
+<p>Met JellyfinReelReciever zoek je vanuit Jellyfin in ReelStreamer. De plugin zet een klein <code>.strm</code>-bestand in je bibliotheek. Dat bestand vertelt Jellyfin waar het de film kan afspelen. Zo hoef je de hele film niet vooraf in die map op te slaan.</p>
+<ol>
+<li>Open het Jellyfin-dashboard en ga naar <b>Plug-ins → Repositories → +</b>. Vul als naam <b>ReelStreamer</b> in en plak het volgende adres.
+<code class="url">https://raw.githubusercontent.com/ReelStreamer/ReelRecievers/main/JellyfinReelReciever/manifest.json</code>
+<button id="copy" type="button" aria-live="polite" hidden>Adres kopiëren</button></li>
+<li>Open de <b>Catalogus</b>, installeer <b>JellyfinReelReciever</b> en herstart Jellyfin. Maak een filmbibliotheek met een map waarin de Jellyfin-server mag schrijven.</li>
+<li>Maak een aparte <a href="../handleiding/#instelling-api-sleutels">API-sleutel</a> in ReelStreamer. Open in het Jellyfin-dashboard <b>ReelStreamer</b>. Vul het interne ReelStreamer-adres, de sleutel en de map van je filmbibliotheek in.</li>
+<li>Kies <b>Opslaan en verbinding testen</b>. Zoek in de plugin één film en kies <b>Toevoegen</b>. Open de film na de bibliotheekscan in Jellyfin en start het afspelen.</li>
+</ol>
+<details><summary>Waarom zie ik de plugin niet in de catalogus?</summary><p>Controleer het adres en vergelijk je Jellyfin-versie met de ondersteunde versie in het <a href="https://raw.githubusercontent.com/ReelStreamer/ReelRecievers/main/JellyfinReelReciever/manifest.json">manifest</a>. De waarde <code>targetAbi</code> geeft aan voor welke Jellyfin-versie de plugin is gebouwd.</p></details>
+</section>
+<section class="glass" id="kodi">
+<small>02 &nbsp; / &nbsp; Plugin in ReelStreamer</small>
+<h2>Kodi</h2>
+<p>Met KodiStreamer stuur je een film of serie vanuit een spot naar Kodi. ReelStreamer schrijft de verwijzing naar een gedeelde map en kan Kodi vragen de bibliotheek te vernieuwen.</p>
+<ol>
+<li>Open <a href="../handleiding/#pluginbeheer">Pluginbeheer</a> in ReelStreamer en schakel <b>KodiStreamer</b> in. Kies een <b>Bibliotheekmap</b> waarin ReelStreamer mag schrijven en die Kodi kan lezen.</li>
+<li>Voeg dezelfde map in Kodi toe via <b>Video’s → Bestanden → Video’s toevoegen</b>. Kies het juiste inhoudstype. Op een ander apparaat kan dezelfde map een ander pad hebben.</li>
+<li>Vul bij <b>Serveradres</b> het adres van ReelStreamer in dat Kodi kan bereiken. Zet voor automatisch vernieuwen in Kodi onder <b>Instellingen → Services → Bediening</b> de webbediening via HTTP aan. Vul bij <b>Kodi-adres</b> het adres van Kodi in, met de gebruikersnaam en het wachtwoord van de webbediening.</li>
+<li>Zet in je persoonlijke pluginvoorkeuren <b>Knop Kodi tonen</b> aan. Open een spot, kies <b>Kodi</b> en speel de titel af vanuit de Kodi-bibliotheek.</li>
+</ol>
+<details><summary>De titel verschijnt pas na een handmatige scan</summary><p>De map is dan leesbaar. Controleer het Kodi-adres, de poort en de aanmeldgegevens van de webbediening. Houd die bediening binnen je eigen netwerk.</p></details>
+</section>
+<section class="glass" id="emby">
+<small>03 &nbsp; / &nbsp; Experimenteel</small>
+<h2>Emby</h2>
+<p>EmbyReelReciever is bedoeld om vanuit Emby titels te zoeken en toe te voegen. De plugin is lokaal te bouwen. Volgens het project is hij nog niet op een echte Emby-server getest. Er is nog geen kant-en-klare release.</p>
+<p>Gebruik voor een proef een aparte testbibliotheek. De <a href="https://github.com/ReelStreamer/ReelRecievers/tree/main/EmbyReelReciever">broncode en bouwinstructies</a> zijn beschikbaar voor wie zelf plugins bouwt.</p>
+<ol>
+<li>Vul na installatie in de plugin het interne adres van ReelStreamer in. Gebruik een eigen API-sleutel of de gegevens van een apart gebruikersaccount.</li>
+<li>Kies een beschrijfbare map voor de Emby-filmbibliotheek. Laat <b>Alle films in de bibliotheek zetten</b> bij de eerste proef uit. Zo blijft de test beperkt tot je eigen selectie.</li>
+<li>Zoek één film, voeg die toe en controleer na de scan of de film zichtbaar is én afspeelt. Test ook op het apparaat waarop je normaal kijkt.</li>
+</ol>
+</section>
+<section class="glass" id="plex">
+<small>04 &nbsp; / &nbsp; Plugin in ReelStreamer</small>
+<h2>Plex</h2>
+<p>Met PlexStreamer ziet Plex je gekozen films als videobestanden in een virtuele map. Je gebruikt twee mappen. ReelStreamer bewaart de verwijzingen in de bronmap. Plex leest de films via het koppelpunt.</p>
+<ol>
+<li>Schakel <b>PlexStreamer</b> in via Pluginbeheer. Kies een <b>Bronmap met streambestanden</b> en vul het <b>ReelStreamer-adres</b> in.</li>
+<li>Kies een aparte lege map als <b>Plex-koppelpunt</b>. Voeg dit koppelpunt in Plex toe aan een filmbibliotheek. Controleer of Plex de gekoppelde map kan lezen.</li>
+<li>Wil je dat de bibliotheek automatisch ververst? Vul het <b>Plex-adres</b>, je <b>Plex-token</b> en bij <b>Plex-bibliotheekonderdeel</b> het nummer van de juiste bibliotheek in. Houd je token privé.</li>
+<li>Zet in je persoonlijke pluginvoorkeuren <b>Knop Plex tonen</b> aan. Kies bij een filmspot <b>Plex</b>. Laat Plex de bibliotheek scannen en start de film.</li>
+</ol>
+<details><summary>De bronmap bevat bestanden, maar Plex blijft leeg</summary><p>Controleer of de virtuele map actief is en de film in het koppelpunt verschijnt. Controleer daarna vanuit Plex of de bibliotheek naar datzelfde koppelpunt wijst. Draait Plex in een container, dan moet de gekoppelde map ook daarin zichtbaar zijn.</p></details>
+</section>
+<section class="intro"><h2>Welk adres vul ik in?</h2>
+<p>Open ReelStreamer vanaf het apparaat dat de verbinding maakt. Gebruik het adres dat daar werkt, inclusief de poort. Met <code>localhost</code> verwijs je naar het apparaat of de container zelf. Staat ReelStreamer ergens anders, gebruik dan de netwerknaam of het lokale IP-adres van de server.</p>
+<div class="actions"><a class="primary" href="../handleiding/#instelling-pluginvoorkeuren">Pluginvoorkeuren →</a><a class="glass" href="https://github.com/ReelStreamer/ReelRecievers">ReelRecievers op GitHub ↗</a></div>
+</section>
+</main>
+<footer class="wrap"><a href="../">← ReelStreamer</a><a href="#top">Naar boven ↑</a></footer>
+<script>
+const copy = document.querySelector('#copy')
+copy.hidden = !navigator.clipboard
+copy.onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(document.querySelector('.url').textContent)
+    copy.textContent = 'Adres gekopieerd'
+  } catch {
+    copy.textContent = 'Selecteer en kopieer het adres hierboven'
+  }
+}
+</script>
+</body></html>

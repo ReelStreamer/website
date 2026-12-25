@@ -1,0 +1,12 @@
+main.wrap,footer.wrap{max-width:1050px}
+.intro{padding:3rem 0 1rem}
+h1{font-size:clamp(2rem,10vw,5rem)}
+section.glass{margin:1.5rem 0;padding:clamp(1rem,5vw,3rem)}
+section.glass p,.intro p,ol{max-width:75ch}
+ol{padding-left:1.45rem}
+li{padding-left:.5rem;margin-bottom:1rem}
+li::marker,li a,p a,summary{color:var(--cyan)}
+li a,p a{text-decoration:underline}
+.url{display:block;overflow-wrap:anywhere;background:#020b2088;padding:.9rem;margin:.75rem 0;border-radius:10px}
+details{border-top:1px solid var(--line);padding-top:1rem}
+@media(max-width:600px){.platforms{grid-template-columns:repeat(2,minmax(0,1fr))}.platforms a{padding:.75rem;font-size:.81rem}}
